@@ -1,0 +1,6 @@
+/* Estilos personalizados para Frappe Bridge */
+
+/* Ejemplo: Evitar resize horizontal en textareas (ya que usamos form-control esto suele estar cubierto, pero forzamos por si acaso) */
+textarea.frappe-bridge-textarea {
+    resize: vertical;
+}

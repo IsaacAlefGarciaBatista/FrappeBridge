@@ -25,7 +25,7 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/frappe_bridge/css/frappe_bridge.css"
+app_include_css = "/assets/frappe_bridge/css/frappe_bridge.css"
 # app_include_js = "/assets/frappe_bridge/js/frappe_bridge.js"
 
 # include js, css files in header of web template
